@@ -1,0 +1,262 @@
+<section class="landing-hero" id="hero">
+  <div class="landing-hero__bg">
+    <img
+      class="landing-hero__bg-img"
+      src="img/landing/hero-bg.jpg"
+      alt=""
+      width="1920"
+      height="1080"
+      loading="eager"
+    />
+  </div>
+  <div class="landing-hero__menu-backdrop" data-hero-menu-backdrop aria-hidden="true"></div>
+  <div class="landing-hero__inner">
+    <header class="landing-hero__header">
+      <nav class="landing-hero__nav" id="landing-hero-nav" aria-label="Главное меню">
+        <div class="landing-hero__nav-panel">
+        <ul>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Главная</a>
+          </li>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Про гида</a>
+          </li>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Программа тура</a>
+          </li>
+          <li class="landing-hero__nav-item--accent">
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Стоимость</a>
+          </li>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Блог</a>
+          </li>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Контакты</a>
+          </li>
+        </ul>
+        </div>
+      </nav>
+      <a class="btn btn--dark btn--sm" href="#">Консультация</a>
+      <div class="landing-hero__menu-toggles">
+        <button type="button" class="landing-hero__menu-close" data-hero-menu-close aria-label="Закрыть меню">
+          <span class="visually-hidden">Закрыть меню</span>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 6L18 18M18 6L6 18" stroke="#FDFDFD" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="landing-hero__burger"
+          aria-controls="landing-hero-nav"
+          aria-expanded="false"
+          data-hero-menu-open
+        >
+          <span class="visually-hidden">Открыть меню</span>
+          <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6h16M4 12h10M4 18h16" stroke="#FDFDFD" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="landing-hero__spacer" aria-hidden="true"></div>
+    <h1 class="landing-hero__title">
+      Насладись прогулкой в горах<br />
+      с командой единомышленников
+    </h1>
+    <button
+      type="button"
+      class="btn btn--light btn--lg landing-hero__search-open-btn"
+      data-hero-search-open
+      aria-expanded="false"
+      aria-controls="hero-search-panel"
+    >
+      Найти программу
+    </button>
+    <div
+      class="landing-hero__search-screen fix-block"
+      id="hero-search-panel"
+      data-hero-search-panel
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="hero-search-screen-title"
+    >
+      <button type="button" class="landing-hero__search-screen-close" data-hero-search-close aria-label="Закрыть">
+        <span class="visually-hidden">Закрыть</span>
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 6L18 18M18 6L6 18" stroke="#FDFDFD" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+      <h2 id="hero-search-screen-title" class="visually-hidden">Подбор программы тура</h2>
+      <div class="landing-hero__search-screen-inner">
+        <form class="landing-hero__search" action="#" method="post" aria-label="Подбор программы тура">
+          <div class="landing-hero__search-panel">
+            <div class="landing-hero__search-row">
+              <div class="landing-field landing-field--dropdown" data-hero-dropdown="location">
+                <div class="landing-field__field">
+                  <input type="hidden" name="location" value="" class="js-hero-location-value" />
+                  <button
+                    class="landing-field__control"
+                    type="button"
+                    data-hero-dropdown-trigger
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    aria-controls="hero-location-listbox"
+                  >
+                    <span data-hero-location-label>Локация для тура</span>
+                    <span class="landing-field__icon" aria-hidden="true">
+                      <img src="img/landing/icon-arrow-down.svg" alt="" width="20" height="20" loading="lazy" />
+                    </span>
+                  </button>
+                  <div
+                    class="landing-field__dropdown"
+                    id="hero-location-listbox"
+                    data-hero-dropdown-panel
+                    role="listbox"
+                    hidden
+                  >
+                    <ul class="landing-field__list">
+                      <li>
+                        <button class="landing-field__option" type="button" role="option" data-value="altay">
+                          Алтай
+                        </button>
+                      </li>
+                      <li>
+                        <button class="landing-field__option" type="button" role="option" data-value="kavkaz">
+                          Кавказ
+                        </button>
+                      </li>
+                      <li>
+                        <button class="landing-field__option" type="button" role="option" data-value="ural">
+                          Урал
+                        </button>
+                      </li>
+                      <li>
+                        <button class="landing-field__option" type="button" role="option" data-value="karelia">
+                          Карелия
+                        </button>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="landing-field__hint">
+                  <p>выберите из списка</p>
+                </div>
+                <p class="landing-field__error js-valid-hero-location" hidden></p>
+              </div>
+              <div class="landing-field landing-field--date" data-hero-field="date">
+                <div class="landing-field__field">
+                  <input
+                    type="text"
+                    class="visually-hidden"
+                    name="tour_date_range"
+                    id="hero-date-range"
+                    readonly
+                    tabindex="-1"
+                    autocomplete="off"
+                  />
+                  <button
+                    class="landing-field__control"
+                    type="button"
+                    data-hero-date-trigger
+                    aria-expanded="false"
+                    aria-haspopup="dialog"
+                    aria-controls="hero-date-range"
+                  >
+                    <span data-hero-date-label>Дата похода</span>
+                    <span class="landing-field__icon landing-field__icon--date" aria-hidden="true">
+                      <img src="img/landing/icon-date.svg" alt="" width="18" height="18" loading="lazy" />
+                    </span>
+                  </button>
+                </div>
+                <div class="landing-field__hint">
+                  <p>укажите диапазон</p>
+                </div>
+                <p class="landing-field__error js-valid-hero-date" hidden></p>
+              </div>
+              <div class="landing-field landing-field--dropdown" data-hero-dropdown="participants">
+                <div class="landing-field__field">
+                  <button
+                    class="landing-field__control"
+                    type="button"
+                    data-hero-dropdown-trigger
+                    aria-expanded="false"
+                    aria-haspopup="dialog"
+                    aria-controls="hero-participants-panel"
+                  >
+                    <span data-hero-participants-label>Участники</span>
+                    <span class="landing-field__icon" aria-hidden="true">
+                      <img src="img/landing/icon-arrow-down.svg" alt="" width="20" height="20" loading="lazy" />
+                    </span>
+                  </button>
+                  <div class="landing-field__dropdown" id="hero-participants-panel" data-hero-dropdown-panel hidden>
+                    <fieldset class="landing-field__fieldset">
+                      <legend class="visually-hidden">Состав группы</legend>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="1" class="js-hero-participant" />
+                        <span>Участник 1</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="2" class="js-hero-participant" />
+                        <span>Участник 2</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="3" class="js-hero-participant" />
+                        <span>Участник 3</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="4" class="js-hero-participant" />
+                        <span>Участник 4</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="5" class="js-hero-participant" />
+                        <span>Участник 5</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="6" class="js-hero-participant" />
+                        <span>Участник 6</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="7" class="js-hero-participant" />
+                        <span>Участник 7</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="8" class="js-hero-participant" />
+                        <span>Участник 8</span>
+                      </label>
+                    </fieldset>
+                    <p class="landing-field__participants-hint" data-hero-participants-count aria-live="polite">
+                      Выбрано: 0. Нужно минимум 4.
+                    </p>
+                  </div>
+                </div>
+                <div class="landing-field__hint">
+                  <p>минимум 4 человека</p>
+                </div>
+                <p class="landing-field__error js-valid-hero-participants" hidden></p>
+              </div>
+              <button class="btn btn--light btn--lg landing-hero__search-submit" type="submit">Найти программу</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,44 @@
+// AOS
+// @use "../../node_modules/aos/dist/aos";
+
+// Swiper
+// @use "../../node_modules/swiper/swiper-bundle.min";
+
+// Config
+@use 'config/global';
+@use 'config/fonts';
+@use 'config/vars';
+
+// UI
+@use 'ui/container';
+@use 'ui/offset';
+
+// Typography
+@use 'ui/typography/text-size';
+@use 'ui/typography/text-style';
+@use 'ui/typography/title';
+
+// Components
+@use 'components/header';
+@use 'components/footer';
+@use 'components/btn';
+@use 'components/landing';
+@use 'components/landing-hero';
+@use 'components/landing-about';
+@use 'components/landing-about-video-modal';
+@use 'components/landing-offer';
+@use 'components/landing-destinations';
+@use 'components/landing-blog';
+@use 'components/landing-gallery';
+@use 'components/landing-site-footer';
+
+// Modals
+@use 'components/modals/modal-default';
+@use 'components/hero-booking-modal';
+
+// Tabs
+// @use 'components/tabs/tabs-default';
+
+// Utils
+// Важно подключать в самом конце
+@use 'utils/utils-main';

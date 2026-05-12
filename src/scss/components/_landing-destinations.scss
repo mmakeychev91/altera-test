@@ -1,0 +1,491 @@
+@use '../config/mixins' as *;
+
+/* Карточка «популярный тур» — Figma: Type=Normal 1:383, Type=Hover 1:417, Type=Mobil 1:400 (get_design_context) */
+
+.landing-destinations {
+  padding-top: 80px;
+  padding-bottom: 48px;
+}
+
+.landing-destinations__header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  margin-right: auto;
+  margin-left: auto;
+
+  @include tablet {
+    align-items: flex-start;
+    width: 100%;
+    max-width: none;
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  @include only-tablet {
+    align-items: center;
+  }
+}
+
+.landing-destinations__header .landing-section-label {
+  @include tablet {
+    font-size: 16px;
+    line-height: 20px;
+    color: #f2be22;
+  }
+}
+
+.landing-destinations__header .landing-section-title {
+  @include tablet {
+    font-size: 24px;
+  }
+}
+
+.landing-destinations__header .landing-section-label--center,
+.landing-destinations__header .landing-section-title--center {
+  @include tablet {
+    max-width: none;
+    margin-right: 0;
+    margin-left: 0;
+    text-align: left;
+  }
+
+  @include only-tablet {
+    text-align: center;
+  }
+}
+
+/* Figma 1:285: полоса на всю ширину вьюпорта, первый слайд с отступом 16px как у заголовка; скролл только внутри полосы (без overflow страницы). */
+.landing-destinations__cards-outer {
+  width: 100%;
+
+  @include tablet {
+    box-sizing: border-box;
+    width: 100vw;
+    margin-right: 0;
+    margin-left: calc(50% - 50vw);
+    padding-left: 16px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+.landing-destinations__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  width: 1180px;
+  margin-top: 40px;
+  margin-right: auto;
+  margin-left: auto;
+
+  @include tablet {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    width: max-content;
+    max-width: none;
+    margin-top: 32px;
+    margin-right: 0;
+    margin-left: 0;
+    padding-right: 16px;
+  }
+
+  @include only-tablet {
+    margin-right: auto;
+    margin-left: auto;
+  }
+}
+
+.landing-destinations__action {
+  margin-top: 32px;
+  text-align: center;
+
+  @include tablet {
+    .btn {
+      padding: 12px 24px;
+      letter-spacing: 0.192px;
+    }
+  }
+}
+
+.tour-card {
+  position: relative;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 380px;
+  height: 500px;
+  margin: 0;
+  color: inherit;
+  text-decoration: none;
+
+  @include tablet {
+    width: 285px;
+    height: 400px;
+  }
+}
+
+.tour-card:focus-visible {
+  outline: 2px solid #f2be22;
+  outline-offset: 3px;
+  border-radius: 32px;
+}
+
+.tour-card__media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 32px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.tour-card__face {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.tour-card__face--default {
+  z-index: 1;
+  transition: opacity 0.2s ease;
+}
+
+/* Слой hover: только при fine pointer + desktop (Figma Type=Hover) */
+.tour-card__face--hover {
+  z-index: 3;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease;
+
+  @media (hover: none), (max-width: 767px) {
+    display: none;
+  }
+}
+
+@media (hover: hover) and (min-width: 768px) {
+  .tour-card__media img {
+    transition: filter 0.2s ease;
+  }
+
+  .tour-card:hover .tour-card__media img {
+    filter: blur(3px);
+  }
+
+  .tour-card:hover .tour-card__face--default {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .tour-card:hover .tour-card__face--hover {
+    opacity: 1;
+    visibility: visible;
+    transition:
+      opacity 0.2s ease,
+      visibility 0.2s ease;
+  }
+
+  /* Нижняя плашка: без backdrop при hover (наслоение с blur картинки) */
+  .tour-card:hover .tour-card__caption-bg {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  /* Рейтинг в состоянии hover в макете не показывается */
+  .tour-card:hover .tour-card__rating {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.2s ease,
+      visibility 0.2s ease;
+  }
+}
+
+/* Рейтинг: в hover-состоянии скрыт (см. макет Type=Hover) */
+.tour-card__rating {
+  position: absolute;
+  top: 10%;
+  right: 0;
+  bottom: 83.6%;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 4px 8px;
+  border-bottom-left-radius: 4px;
+  border-top-left-radius: 4px;
+  backdrop-filter: blur(2px);
+  background-color: rgb(253 253 253 / 40%);
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease;
+
+  @include tablet {
+    top: 9.2%;
+    bottom: 82.8%;
+  }
+}
+
+.tour-card__rating-inner {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+
+.tour-card__rating img {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.tour-card__rating p {
+  position: relative;
+  flex-shrink: 0;
+  margin: 0;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 18px;
+  color: #1a3e3e;
+}
+
+/* ——— Normal (default face) ——— */
+
+.tour-card__face--default .tour-card__caption-bg {
+  position: absolute;
+  top: 82%;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+  border-bottom-right-radius: 32px;
+  border-bottom-left-radius: 32px;
+  backdrop-filter: blur(3px);
+  background-color: rgb(255 255 255 / 20%);
+
+  @include tablet {
+    top: 82.5%;
+  }
+}
+
+.tour-card__face--default h3 {
+  position: absolute;
+  top: 86%;
+  right: 40.26%;
+  bottom: 8.2%;
+  left: 8.42%;
+  z-index: 1;
+  box-sizing: border-box;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #fdfdfd;
+
+  @include tablet {
+    top: 88.25%;
+    right: 40.35%;
+    bottom: 6%;
+    left: 8.42%;
+    font-size: 18px;
+    line-height: 1.2;
+  }
+}
+
+.tour-card__face--default > p {
+  position: absolute;
+  top: 91.8%;
+  right: 40.26%;
+  bottom: 4.6%;
+  left: 8.42%;
+  z-index: 1;
+  box-sizing: border-box;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  color: #fdfdfd;
+
+  @include tablet {
+    display: none;
+  }
+}
+
+.tour-card__face--default .tour-card__price {
+  position: absolute;
+  top: 87%;
+  right: 8.42%;
+  bottom: 5%;
+  left: 68.95%;
+  z-index: 1;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  border-radius: 4px;
+  background-color: rgb(255 255 255 / 30%);
+
+  p {
+    position: relative;
+    flex-shrink: 0;
+    margin: 0;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    color: #fdfdfd;
+  }
+
+  @include tablet {
+    top: calc(50% + 165px);
+    right: 8.42%;
+    bottom: auto;
+    left: 68.07%;
+    padding: 6px 12px;
+    transform: translateY(-50%);
+
+    p {
+      font-size: 16px;
+      line-height: 18px;
+    }
+  }
+}
+
+/* ——— Hover (Figma 1:417) ——— */
+
+/* Hover-оверлей: только rgba — blur картинки через filter на img (иначе backdrop даёт двухфазную отрисовку). */
+.tour-card__hover-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: 32px;
+  background-color: rgb(255 255 255 / 20%);
+}
+
+.tour-card__hover-kicker {
+  position: absolute;
+  top: 11.8%;
+  right: 40.26%;
+  bottom: 84.6%;
+  left: 8.42%;
+  z-index: 1;
+  box-sizing: border-box;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  color: #fdfdfd;
+}
+
+.tour-card__hover-headline {
+  position: absolute;
+  top: 6%;
+  right: 40.26%;
+  bottom: 88.2%;
+  left: 8.42%;
+  z-index: 1;
+  box-sizing: border-box;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #fdfdfd;
+}
+
+.tour-card__hover-price {
+  position: absolute;
+  top: 7%;
+  right: 8.42%;
+  bottom: 85%;
+  left: 68.95%;
+  z-index: 1;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  border-radius: 4px;
+  background-color: rgb(255 255 255 / 30%);
+
+  p {
+    margin: 0;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    color: #fdfdfd;
+  }
+}
+
+.tour-card__hover-desc {
+  position: absolute;
+  top: 115px;
+  left: 32px;
+  z-index: 1;
+  box-sizing: border-box;
+  width: 316px;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fdfdfd;
+}
+
+.tour-card__hover-cta {
+  position: absolute;
+  top: 436px;
+  left: 32px;
+  z-index: 1;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.192px;
+  color: #fdfdfd;
+  background-color: #1a3e3e;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+@media (hover: hover) {
+  .tour-card__hover-cta:hover {
+    background-color: #fdfdfd;
+    border-color: #1a3e3e;
+    color: #1a3e3e;
+  }
+}
+
+.tour-card__hover-cta:active {
+  background-color: #e8eded;
+  border-color: #1a3e3e;
+  color: #1a3e3e;
+}

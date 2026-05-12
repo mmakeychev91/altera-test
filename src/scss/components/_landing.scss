@@ -1,0 +1,65 @@
+@use '../config/mixins' as *;
+
+.page__body--landing {
+  overflow-x: clip;
+
+  .site-container {
+    overflow: visible;
+  }
+}
+
+.landing {
+  max-width: 1920px;
+  margin: 0 auto;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 400;
+  color: #18121e;
+  background-color: #ffffff;
+}
+
+.landing > section:not(.landing-hero) {
+  @include tablet {
+    padding-inline: 16px;
+    padding-block: 50px;
+    box-sizing: border-box;
+  }
+}
+
+.landing > section.landing-hero {
+  @include tablet {
+    padding-inline: 0;
+    box-sizing: border-box;
+  }
+}
+
+.landing-section-label {
+  margin: 0;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 20px;
+  color: #f2be22;
+}
+
+.landing-section-label--center {
+  text-align: center;
+}
+
+.landing-section-title {
+  margin: 0;
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1.2;
+  color: #18121e;
+}
+
+.landing-section-title--center {
+  max-width: 580px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.landing-about__intro,
+.landing-offer__intro {
+  @include remove-margin;
+}

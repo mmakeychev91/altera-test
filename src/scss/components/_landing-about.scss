@@ -1,0 +1,248 @@
+@use '../config/mixins' as *;
+
+.landing-about {
+  padding-top: 100px;
+}
+
+.landing-about__grid {
+  @include tablet-plus {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 120px;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    width: 1180px;
+    margin: 0 auto;
+  }
+
+  @include only-tablet {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 40px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  @include mobile {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 40px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+}
+
+.landing-about__visual {
+  position: relative;
+  flex-shrink: 0;
+
+  @include tablet-plus {
+    width: 480px;
+    height: 526px;
+  }
+
+  @include only-tablet {
+    flex: 0 1 42%;
+    width: 42%;
+    max-width: 400px;
+    min-width: 240px;
+    height: 416px;
+    overflow: hidden;
+    border-radius: 24px;
+  }
+
+  @include mobile {
+    order: 2;
+    width: 100%;
+    max-width: none;
+    height: 416px;
+    overflow: hidden;
+    border-radius: 24px;
+  }
+}
+
+.landing-about__photos {
+  position: absolute;
+  inset: 0;
+}
+
+.landing-about__photo {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 24px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.landing-about__photo--back {
+  top: 0;
+  left: 0;
+  width: 350px;
+  height: 400px;
+
+  @include tablet {
+    display: none;
+  }
+}
+
+.landing-about__photo--front {
+  top: 126px;
+  left: 130px;
+  width: 350px;
+  height: 400px;
+
+  @include tablet {
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.landing-about__play {
+  position: absolute;
+  top: 301px;
+  left: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  background: transparent;
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+
+  &:hover .landing-about__play-bg {
+    background-color: rgb(253 253 253 / 90%);
+  }
+
+  &:active {
+    transform: scale(1.02);
+  }
+
+  @include tablet {
+    top: 50%;
+    left: 50%;
+    z-index: 2;
+    transform: translate(-50%, -50%);
+
+    &:hover {
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+
+    &:active {
+      transform: translate(-50%, -50%) scale(1.02);
+    }
+  }
+}
+
+.landing-about__play-bg {
+  position: absolute;
+  inset: 0;
+  border-radius: 100px;
+  background-color: rgb(253 253 253 / 60%);
+  transition: background-color 0.2s ease;
+}
+
+.landing-about__play img {
+  position: relative;
+  z-index: 1;
+  width: 22px;
+  height: 22px;
+}
+
+.landing-about__content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  flex-shrink: 0;
+
+  @include tablet-plus {
+    width: 580px;
+  }
+
+  @include only-tablet {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: none;
+    width: auto;
+    gap: 24px;
+  }
+
+  @include mobile {
+    order: 1;
+    width: 100%;
+    max-width: none;
+    gap: 24px;
+  }
+}
+
+.landing-about__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.landing-about__heading {
+  margin: 0;
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1.2;
+  color: #18121e;
+
+  @include tablet {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+}
+
+.landing-about__text {
+  @include remove-margin;
+
+  p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #18121e;
+
+    @include tablet {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+  }
+}
+
+.landing-about__content > .btn {
+  align-self: flex-start;
+}
+
+/* Figma 1:229–1:231 — моб./tablet подпись «о нашем походе»: 16 / 20, Regular, #f2be22 */
+.landing-about__intro .landing-section-label {
+  @include tablet {
+    font-size: 16px;
+    line-height: 20px;
+  }
+}

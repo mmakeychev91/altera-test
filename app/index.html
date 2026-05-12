@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="ru" class="page">
+  <head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  />
+  <link rel="shortcut icon" href="favicon.svg" type="image/x-icon" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Горные прогулки — главная</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link href="https://fonts.cdnfonts.com/css/next-art" rel="stylesheet" />
+  <link rel="stylesheet" href="vendor/flatpickr.min.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+  <body class="page__body page__body--landing">
+    <div class="site-container">
+      <main class="main">
+        <div class="landing">
+  <section class="landing-hero" id="hero">
+  <div class="landing-hero__bg">
+    <img
+      class="landing-hero__bg-img"
+      src="img/landing/hero-bg.jpg"
+      alt=""
+      width="1920"
+      height="1080"
+      loading="eager"
+    />
+  </div>
+  <div class="landing-hero__menu-backdrop" data-hero-menu-backdrop aria-hidden="true"></div>
+  <div class="landing-hero__inner">
+    <header class="landing-hero__header">
+      <nav class="landing-hero__nav" id="landing-hero-nav" aria-label="Главное меню">
+        <div class="landing-hero__nav-panel">
+        <ul>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Главная</a>
+          </li>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Про гида</a>
+          </li>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Программа тура</a>
+          </li>
+          <li class="landing-hero__nav-item--accent">
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Стоимость</a>
+          </li>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Блог</a>
+          </li>
+          <li>
+            <span class="landing-hero__nav-bullet" aria-hidden="true">
+              <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+            </span>
+            <a href="#">Контакты</a>
+          </li>
+        </ul>
+        </div>
+      </nav>
+      <a class="btn btn--dark btn--sm" href="#">Консультация</a>
+      <div class="landing-hero__menu-toggles">
+        <button type="button" class="landing-hero__menu-close" data-hero-menu-close aria-label="Закрыть меню">
+          <span class="visually-hidden">Закрыть меню</span>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 6L18 18M18 6L6 18" stroke="#FDFDFD" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="landing-hero__burger"
+          aria-controls="landing-hero-nav"
+          aria-expanded="false"
+          data-hero-menu-open
+        >
+          <span class="visually-hidden">Открыть меню</span>
+          <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6h16M4 12h10M4 18h16" stroke="#FDFDFD" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="landing-hero__spacer" aria-hidden="true"></div>
+    <h1 class="landing-hero__title">
+      Насладись прогулкой в горах<br />
+      с командой единомышленников
+    </h1>
+    <button
+      type="button"
+      class="btn btn--light btn--lg landing-hero__search-open-btn"
+      data-hero-search-open
+      aria-expanded="false"
+      aria-controls="hero-search-panel"
+    >
+      Найти программу
+    </button>
+    <div
+      class="landing-hero__search-screen fix-block"
+      id="hero-search-panel"
+      data-hero-search-panel
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="hero-search-screen-title"
+    >
+      <button type="button" class="landing-hero__search-screen-close" data-hero-search-close aria-label="Закрыть">
+        <span class="visually-hidden">Закрыть</span>
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 6L18 18M18 6L6 18" stroke="#FDFDFD" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+      <h2 id="hero-search-screen-title" class="visually-hidden">Подбор программы тура</h2>
+      <div class="landing-hero__search-screen-inner">
+        <form class="landing-hero__search" action="#" method="post" aria-label="Подбор программы тура">
+          <div class="landing-hero__search-panel">
+            <div class="landing-hero__search-row">
+              <div class="landing-field landing-field--dropdown" data-hero-dropdown="location">
+                <div class="landing-field__field">
+                  <input type="hidden" name="location" value="" class="js-hero-location-value" />
+                  <button
+                    class="landing-field__control"
+                    type="button"
+                    data-hero-dropdown-trigger
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    aria-controls="hero-location-listbox"
+                  >
+                    <span data-hero-location-label>Локация для тура</span>
+                    <span class="landing-field__icon" aria-hidden="true">
+                      <img src="img/landing/icon-arrow-down.svg" alt="" width="20" height="20" loading="lazy" />
+                    </span>
+                  </button>
+                  <div
+                    class="landing-field__dropdown"
+                    id="hero-location-listbox"
+                    data-hero-dropdown-panel
+                    role="listbox"
+                    hidden
+                  >
+                    <ul class="landing-field__list">
+                      <li>
+                        <button class="landing-field__option" type="button" role="option" data-value="altay">
+                          Алтай
+                        </button>
+                      </li>
+                      <li>
+                        <button class="landing-field__option" type="button" role="option" data-value="kavkaz">
+                          Кавказ
+                        </button>
+                      </li>
+                      <li>
+                        <button class="landing-field__option" type="button" role="option" data-value="ural">
+                          Урал
+                        </button>
+                      </li>
+                      <li>
+                        <button class="landing-field__option" type="button" role="option" data-value="karelia">
+                          Карелия
+                        </button>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="landing-field__hint">
+                  <p>выберите из списка</p>
+                </div>
+                <p class="landing-field__error js-valid-hero-location" hidden></p>
+              </div>
+              <div class="landing-field landing-field--date" data-hero-field="date">
+                <div class="landing-field__field">
+                  <input
+                    type="text"
+                    class="visually-hidden"
+                    name="tour_date_range"
+                    id="hero-date-range"
+                    readonly
+                    tabindex="-1"
+                    autocomplete="off"
+                  />
+                  <button
+                    class="landing-field__control"
+                    type="button"
+                    data-hero-date-trigger
+                    aria-expanded="false"
+                    aria-haspopup="dialog"
+                    aria-controls="hero-date-range"
+                  >
+                    <span data-hero-date-label>Дата похода</span>
+                    <span class="landing-field__icon landing-field__icon--date" aria-hidden="true">
+                      <img src="img/landing/icon-date.svg" alt="" width="18" height="18" loading="lazy" />
+                    </span>
+                  </button>
+                </div>
+                <div class="landing-field__hint">
+                  <p>укажите диапазон</p>
+                </div>
+                <p class="landing-field__error js-valid-hero-date" hidden></p>
+              </div>
+              <div class="landing-field landing-field--dropdown" data-hero-dropdown="participants">
+                <div class="landing-field__field">
+                  <button
+                    class="landing-field__control"
+                    type="button"
+                    data-hero-dropdown-trigger
+                    aria-expanded="false"
+                    aria-haspopup="dialog"
+                    aria-controls="hero-participants-panel"
+                  >
+                    <span data-hero-participants-label>Участники</span>
+                    <span class="landing-field__icon" aria-hidden="true">
+                      <img src="img/landing/icon-arrow-down.svg" alt="" width="20" height="20" loading="lazy" />
+                    </span>
+                  </button>
+                  <div class="landing-field__dropdown" id="hero-participants-panel" data-hero-dropdown-panel hidden>
+                    <fieldset class="landing-field__fieldset">
+                      <legend class="visually-hidden">Состав группы</legend>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="1" class="js-hero-participant" />
+                        <span>Участник 1</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="2" class="js-hero-participant" />
+                        <span>Участник 2</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="3" class="js-hero-participant" />
+                        <span>Участник 3</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="4" class="js-hero-participant" />
+                        <span>Участник 4</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="5" class="js-hero-participant" />
+                        <span>Участник 5</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="6" class="js-hero-participant" />
+                        <span>Участник 6</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="7" class="js-hero-participant" />
+                        <span>Участник 7</span>
+                      </label>
+                      <label class="landing-field__check">
+                        <input type="checkbox" name="participant[]" value="8" class="js-hero-participant" />
+                        <span>Участник 8</span>
+                      </label>
+                    </fieldset>
+                    <p class="landing-field__participants-hint" data-hero-participants-count aria-live="polite">
+                      Выбрано: 0. Нужно минимум 4.
+                    </p>
+                  </div>
+                </div>
+                <div class="landing-field__hint">
+                  <p>минимум 4 человека</p>
+                </div>
+                <p class="landing-field__error js-valid-hero-participants" hidden></p>
+              </div>
+              <button class="btn btn--light btn--lg landing-hero__search-submit" type="submit">Найти программу</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section class="landing-about" id="about">
+  <div class="landing-about__grid">
+    <div class="landing-about__visual">
+      <div class="landing-about__photos" aria-hidden="true">
+        <div class="landing-about__photo landing-about__photo--back">
+          <img src="img/landing/about-back.jpg" alt="" width="350" height="400" loading="lazy" />
+        </div>
+        <div class="landing-about__photo landing-about__photo--front">
+          <img src="img/landing/about-front.jpg" alt="" width="350" height="400" loading="lazy" />
+        </div>
+      </div>
+      <button class="landing-about__play" type="button" data-about-video-play aria-label="Воспроизвести видео">
+        <span class="landing-about__play-bg"></span>
+        <img src="img/landing/icon-play.svg" alt="" width="22" height="22" loading="lazy" />
+      </button>
+    </div>
+    <div class="landing-about__content">
+      <div class="landing-about__intro">
+        <p class="landing-section-label">о нашем походе</p>
+        <h2 class="landing-about__heading">Исследуйте все горные массивы мира вместе с нами</h2>
+      </div>
+      <div class="landing-about__text">
+        <p>
+          Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney, штат Вирджиния, взял одно из самых странных слов в Lorem Ipsum, "consectetur"и занялся его поисками в классической латинской литературе.
+        </p>
+      </div>
+      <a class="btn btn--dark btn--sm" href="#">Программа тура</a>
+    </div>
+  </div>
+  <div class="modal landing-about-video-modal js-modal" role="presentation">
+    <div
+      class="modal__container landing-about-video-modal__box"
+      data-modal-target="about-video"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="about-video-dialog-title"
+    >
+      <button class="modal__close js-modal-close" type="button" aria-label="Закрыть видео"></button>
+      <div class="modal__content landing-about-video-modal__content">
+        <h2 id="about-video-dialog-title" class="visually-hidden">Видео о походе</h2>
+        <div class="landing-about-video-modal__aspect" data-about-video-wrap></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section class="landing-offer" id="offer">
+  <div class="landing-offer__layout">
+    <div class="landing-offer__main">
+      <div class="landing-offer__intro">
+        <p class="landing-section-label">наше предложение</p>
+        <h2 class="landing-offer__heading">Лучшие программы для тебя</h2>
+      </div>
+      <div class="landing-offer__lead">
+        <p>
+          Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа.
+        </p>
+      </div>
+      <ul class="landing-offer__features">
+        <li class="landing-feature">
+          <div class="landing-feature__icon landing-feature__icon--mint">
+            <img src="img/landing/icon-guide.svg" alt="" width="36" height="36" loading="lazy" />
+          </div>
+          <div class="landing-feature__text">
+            <p>Опытный гид</p>
+            <p>
+              Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.
+            </p>
+          </div>
+        </li>
+        <li class="landing-feature">
+          <div class="landing-feature__icon landing-feature__icon--blue">
+            <img src="img/landing/icon-safe.svg" alt="" width="36" height="36" loading="lazy" />
+          </div>
+          <div class="landing-feature__text">
+            <p>Безопасный поход</p>
+            <p>
+              Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.
+            </p>
+          </div>
+        </li>
+        <li class="landing-feature">
+          <div class="landing-feature__icon landing-feature__icon--sand">
+            <img src="img/landing/icon-price.svg" alt="" width="36" height="36" loading="lazy" />
+          </div>
+          <div class="landing-feature__text">
+            <p>Лояльные цены</p>
+            <p>
+              Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.
+            </p>
+          </div>
+        </li>
+      </ul>
+      <a class="btn btn--dark btn--lg" href="#">Стоимость программ</a>
+    </div>
+    <div class="landing-offer__mosaic" aria-hidden="true">
+      <div class="landing-offer__tile landing-offer__tile--tl">
+        <img src="img/landing/offer-1.jpg" alt="" width="250" height="250" loading="lazy" />
+      </div>
+      <div class="landing-offer__tile landing-offer__tile--tr">
+        <img src="img/landing/offer-2.jpg" alt="" width="250" height="250" loading="lazy" />
+      </div>
+      <div class="landing-offer__tile landing-offer__tile--bl">
+        <img src="img/landing/offer-3.jpg" alt="" width="250" height="250" loading="lazy" />
+      </div>
+      <div class="landing-offer__tile landing-offer__tile--br">
+        <img src="img/landing/offer-4.jpg" alt="" width="250" height="250" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section class="landing-destinations" id="tours">
+  <div class="landing-destinations__header">
+    <p class="landing-section-label landing-section-label--center">по версии отдыхающих</p>
+    <h2 class="landing-section-title landing-section-title--center" id="landing-destinations-heading">
+      Популярные направления
+    </h2>
+  </div>
+  <div
+    class="landing-destinations__cards-outer"
+    role="region"
+    aria-labelledby="landing-destinations-heading"
+  >
+    <div class="landing-destinations__cards">
+    <a class="tour-card" href="#" aria-label="Озеро возле гор, от 480 $">
+      <div class="tour-card__media">
+        <img src="img/landing/tour-1.jpg" alt="" width="380" height="500" loading="lazy" />
+      </div>
+      <div class="tour-card__rating">
+        <div class="tour-card__rating-inner">
+          <img src="img/landing/icon-star.svg" alt="" width="24" height="24" loading="lazy" />
+          <p>4.9</p>
+        </div>
+      </div>
+      <div class="tour-card__face tour-card__face--default">
+        <div class="tour-card__caption-bg" aria-hidden="true"></div>
+        <h3>Озеро возле гор</h3>
+        <p>романтическое приключение</p>
+        <div class="tour-card__price">
+          <p>480 $</p>
+        </div>
+      </div>
+      <div class="tour-card__face tour-card__face--hover" aria-hidden="true">
+        <div class="tour-card__hover-bg" aria-hidden="true"></div>
+        <p class="tour-card__hover-kicker">романтическое приключение</p>
+        <p class="tour-card__hover-headline">Озеро возле гор</p>
+        <div class="tour-card__hover-price">
+          <p>480 $</p>
+        </div>
+        <p class="tour-card__hover-desc">
+          Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney, штат Вирджиния, взял одно из самых странных слов в Lorem Ipsum, "consectetur"и занялся его поисками в классической латинской литературе.
+        </p>
+        <span class="tour-card__hover-cta">Программа тура</span>
+      </div>
+    </a>
+    <a class="tour-card" href="#" aria-label="Ночь в горах, от 500 $">
+      <div class="tour-card__media">
+        <img src="img/landing/tour-2.jpg" alt="" width="380" height="500" loading="lazy" />
+      </div>
+      <div class="tour-card__rating">
+        <div class="tour-card__rating-inner">
+          <img src="img/landing/icon-star.svg" alt="" width="24" height="24" loading="lazy" />
+          <p>4.5</p>
+        </div>
+      </div>
+      <div class="tour-card__face tour-card__face--default">
+        <div class="tour-card__caption-bg" aria-hidden="true"></div>
+        <h3>Ночь в горах</h3>
+        <p>в компании друзей</p>
+        <div class="tour-card__price">
+          <p>500 $</p>
+        </div>
+      </div>
+      <div class="tour-card__face tour-card__face--hover" aria-hidden="true">
+        <div class="tour-card__hover-bg" aria-hidden="true"></div>
+        <p class="tour-card__hover-kicker">в компании друзей</p>
+        <p class="tour-card__hover-headline">Ночь в горах</p>
+        <div class="tour-card__hover-price">
+          <p>500 $</p>
+        </div>
+        <p class="tour-card__hover-desc">
+          Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney, штат Вирджиния, взял одно из самых странных слов в Lorem Ipsum, "consectetur"и занялся его поисками в классической латинской литературе.
+        </p>
+        <span class="tour-card__hover-cta">Программа тура</span>
+      </div>
+    </a>
+    <a class="tour-card" href="#" aria-label="Йога в горах, от 230 $">
+      <div class="tour-card__media">
+        <img src="img/landing/tour-3.jpg" alt="" width="380" height="500" loading="lazy" />
+      </div>
+      <div class="tour-card__rating">
+        <div class="tour-card__rating-inner">
+          <img src="img/landing/icon-star.svg" alt="" width="24" height="24" loading="lazy" />
+          <p>5.0</p>
+        </div>
+      </div>
+      <div class="tour-card__face tour-card__face--default">
+        <div class="tour-card__caption-bg" aria-hidden="true"></div>
+        <h3>Йога в горах</h3>
+        <p>для тех, кто забоится о себе</p>
+        <div class="tour-card__price">
+          <p>230 $</p>
+        </div>
+      </div>
+      <div class="tour-card__face tour-card__face--hover" aria-hidden="true">
+        <div class="tour-card__hover-bg" aria-hidden="true"></div>
+        <p class="tour-card__hover-kicker">для тех, кто забоится о себе</p>
+        <p class="tour-card__hover-headline">Йога в горах</p>
+        <div class="tour-card__hover-price">
+          <p>230 $</p>
+        </div>
+        <p class="tour-card__hover-desc">
+          Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney, штат Вирджиния, взял одно из самых странных слов в Lorem Ipsum, "consectetur"и занялся его поисками в классической латинской литературе.
+        </p>
+        <span class="tour-card__hover-cta">Программа тура</span>
+      </div>
+    </a>
+    </div>
+  </div>
+  <div class="landing-destinations__action">
+    <a class="btn btn--dark btn--lg" href="#">Рейтинг направлений</a>
+  </div>
+</section>
+
+  <section class="landing-blog" id="blog">
+  <div class="landing-blog__header">
+    <p class="landing-section-label landing-section-label--center">делимся впечатлениями</p>
+    <h2 class="landing-section-title landing-section-title--center" id="landing-blog-heading">
+      Блог о путешествиях
+    </h2>
+  </div>
+  <div
+    class="landing-blog__grid-outer"
+    role="region"
+    aria-labelledby="landing-blog-heading"
+  >
+  <div class="landing-blog__grid">
+    <a class="blog-card" href="#" aria-label="Красивая Италя, какая она в реальности? Читать статью">
+      <div class="blog-card__pic">
+        <img src="img/landing/blog-1.jpg" alt="" width="230" height="280" loading="lazy" />
+      </div>
+      <div class="blog-card__body">
+        <h3>Красивая Италя, какая она в реальности?</h3>
+        <p>
+          Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.
+        </p>
+        <div class="blog-card__meta">
+          <time datetime="2023-04-01">01/04/2023</time>
+          <span>читать статью</span>
+        </div>
+      </div>
+    </a>
+    <a class="blog-card" href="#" aria-label="Долой сомнения! Весь мир открыт для вас! Читать статью">
+      <div class="blog-card__pic blog-card__pic--crop">
+        <img src="img/landing/blog-2.jpg" alt="" width="230" height="280" loading="lazy" />
+      </div>
+      <div class="blog-card__body">
+        <h3>Долой сомнения! Весь мир открыт для вас!</h3>
+        <p>
+          Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации ... независимые способы реализации соответствующих условий активизации ...Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации ... независимые способы реализации соответствующих условий активизации ...
+        </p>
+        <div class="blog-card__meta">
+          <time datetime="2023-04-01">01/04/2023</time>
+          <span>читать статью</span>
+        </div>
+      </div>
+    </a>
+    <a class="blog-card" href="#" aria-label="Как подготовиться к путешествию в одиночку? Читать статью">
+      <div class="blog-card__pic">
+        <img src="img/landing/blog-3.jpg" alt="" width="230" height="280" loading="lazy" />
+      </div>
+      <div class="blog-card__body">
+        <h3>Как подготовиться к путешествию в одиночку?</h3>
+        <p>
+          Для современного мира базовый вектор развития предполагает.
+        </p>
+        <div class="blog-card__meta">
+          <time datetime="2023-04-01">01/04/2023</time>
+          <span>читать статью</span>
+        </div>
+      </div>
+    </a>
+    <a class="blog-card" href="#" aria-label="Индия ... летим? Читать статью">
+      <div class="blog-card__pic">
+        <img src="img/landing/blog-4.jpg" alt="" width="230" height="280" loading="lazy" />
+      </div>
+      <div class="blog-card__body">
+        <h3>Индия ... летим?</h3>
+        <p>
+          Для современного мира базовый.
+        </p>
+        <div class="blog-card__meta">
+          <time datetime="2023-04-01">01/04/2023</time>
+          <span>читать статью</span>
+        </div>
+      </div>
+    </a>
+  </div>
+  </div>
+  <div class="landing-blog__action">
+    <a class="btn btn--dark btn--lg" href="#">Другие материалы</a>
+  </div>
+</section>
+
+  <section class="landing-gallery" id="gallery">
+  <div class="landing-gallery__header">
+    <p class="landing-section-label landing-section-label--center">фото-отчет</p>
+    <h2 class="landing-section-title landing-section-title--center" id="landing-gallery-heading">
+      Делимся впечатлениями
+    </h2>
+  </div>
+  <div
+    class="landing-gallery__grid-outer"
+    role="region"
+    aria-labelledby="landing-gallery-heading"
+  >
+  <div class="landing-gallery__grid">
+    <div class="landing-gallery__row">
+      <div class="landing-gallery__cell landing-gallery__cell--wide-top-left">
+        <img src="img/landing/gallery-1.jpg" alt="" width="580" height="250" loading="lazy" />
+      </div>
+      <div class="landing-gallery__cell landing-gallery__cell--narrow-top">
+        <img src="img/landing/gallery-3.jpg" alt="" width="280" height="250" loading="lazy" />
+      </div>
+      <div class="landing-gallery__cell landing-gallery__cell--narrow-top-right">
+        <img src="img/landing/gallery-5.jpg" alt="" width="280" height="250" loading="lazy" />
+      </div>
+    </div>
+    <div class="landing-gallery__row">
+      <div class="landing-gallery__cell landing-gallery__cell--narrow-bottom landing-gallery__cell--dim">
+        <img src="img/landing/gallery-4.jpg" alt="" width="280" height="250" loading="lazy" />
+      </div>
+      <div class="landing-gallery__cell landing-gallery__cell--wide-bottom">
+        <img src="img/landing/gallery-2.jpg" alt="" width="580" height="250" loading="lazy" />
+      </div>
+      <div class="landing-gallery__cell landing-gallery__cell--narrow-bottom-right">
+        <img src="img/landing/gallery-6.jpg" alt="" width="280" height="250" loading="lazy" />
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+  <footer class="landing-site-footer" id="contacts">
+  <div class="landing-site-footer__main">
+    <div class="landing-site-footer__col landing-site-footer__col--company">
+      <h3>Компания</h3>
+      <div class="landing-site-footer__about">
+        <p>
+          Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney.
+        </p>
+      </div>
+      <div class="landing-site-footer__contacts">
+        <a href="mailto:info@domain.com">info@domain.com</a>
+        <a href="tel:+71234567890">+7 (123) 456-78-90</a>
+      </div>
+      <div class="landing-site-footer__social">
+        <a href="#" aria-label="Telegram">
+          <img src="img/landing/icon-telegram.svg" alt="" width="32" height="32" loading="lazy" />
+        </a>
+        <a href="#" aria-label="ВКонтакте">
+          <img src="img/landing/icon-vk.svg" alt="" width="32" height="32" loading="lazy" />
+        </a>
+      </div>
+    </div>
+    <div class="landing-site-footer__col landing-site-footer__col--services">
+      <h3>Наши услуги</h3>
+      <ul class="landing-site-footer__list">
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <a href="#">Прогулки в горы летом</a>
+        </li>
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <a href="#">Зимние походы в горы</a>
+        </li>
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <a href="#">Посещение храмов в горах</a>
+        </li>
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <a href="#">Экстремальные виды туризма</a>
+        </li>
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <div class="landing-site-footer__row">
+            <a href="#">Походы в джунглях Амазонии</a>
+            <span class="landing-site-footer__badge">
+              <span>NEW</span>
+            </span>
+          </div>
+        </li>
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <div class="landing-site-footer__row">
+            <a href="#">Поездка в Африку</a>
+            <span class="landing-site-footer__hand-pointer" aria-hidden="true">
+              <img src="img/landing/icon-hand-pointer.svg" alt="" width="21" height="24" loading="lazy" />
+            </span>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="landing-site-footer__col landing-site-footer__col--travel">
+      <h3>Важно для путешествий</h3>
+      <ul class="landing-site-footer__list">
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <a href="#">Как собрать в долгий поход?</a>
+        </li>
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <a href="#">Жизненно важные предметы для похода</a>
+        </li>
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <a href="#">Медицинская страховка, гарантии безопасности</a>
+        </li>
+        <li>
+          <span class="landing-site-footer__bullet" aria-hidden="true">
+            <img src="img/landing/icon-bullet.svg" alt="" width="6" height="10" loading="lazy" />
+          </span>
+          <a href="#">Если вы врач - загляните сюда</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="landing-site-footer__legal">
+    <div class="landing-site-footer__legal-inner">
+      <p>ИП Ипшечка, 2023 - 2026</p>
+      <a href="#">Политика обработки персональных данных</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+      </main>
+      <!-- Модальное окно -->
+<div class="modal js-modal">
+  <div class="modal__container fade" role="dialog" aria-modal="true" data-modal-target="modal">
+    <button class="modal__close js-modal-close" aria-label="Закрыть модальное окно"></button>
+    <div class="modal__content"></div>
+  </div>
+</div>
+
+
+
+    </div>
+    <div class="modal hero-booking-modal js-modal" role="presentation">
+  <div
+    class="modal__container hero-booking-modal__box"
+    data-modal-target="hero-booking-success"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="hero-booking-modal-title"
+  >
+    <button class="modal__close js-modal-close hero-booking-modal__close" type="button" aria-label="Закрыть"></button>
+    <div class="modal__content hero-booking-modal__content">
+      <h2 id="hero-booking-modal-title">Запись подтверждена</h2>
+      <p>Мы получили ваши данные по подбору программы. Отправка на сервер в этом макете не выполняется.</p>
+      <button class="btn btn--dark btn--sm js-modal-close" type="button">Хорошо</button>
+    </div>
+  </div>
+</div>
+
+  </body>
+</html>
